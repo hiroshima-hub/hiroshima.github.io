@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="228" viewBox="0 0 1100 228" role="img" aria-labelledby="title desc">
+  <title id="title">水素と酸素から水ができる反応</title>
+  <desc id="desc">水素分子2個と酸素分子1個から水分子2個ができる。水素原子と酸素原子は、反応の前後でそれぞれ同じ数だけある。</desc>
+  <defs>
+    <g id="h"><circle r="21" fill="#f4f8fd" stroke="#254967" stroke-width="2.5"/><text class="atom" y="8">H</text></g>
+    <g id="o"><circle r="28" fill="#ffddd1" stroke="#924932" stroke-width="2.5"/><text class="atom" y="8">O</text></g>
+    <g id="hydrogen"><use href="#h" x="-19"/><use href="#h" x="19"/></g>
+    <g id="water"><use href="#o"/><use href="#h" x="-29" y="26"/><use href="#h" x="29" y="26"/></g>
+  </defs>
+  <style>
+    text { text-anchor: middle; font-family: "Yu Gothic", Meiryo, sans-serif; fill: #182f42; }
+    .atom { font-family: Arial, sans-serif; font-size: 24px; font-weight: bold; }
+    .name { font-size: 27px; font-weight: bold; }
+    .band { fill: #f6f9fc; stroke: #c9d5dd; stroke-width: 2; }
+  </style>
+  <rect class="band" x="16" y="12" width="543" height="201" rx="14"/>
+  <rect class="band" x="693" y="12" width="391" height="201" rx="14"/>
+  <g class="name"><text x="165" y="59">水素分子 2 個</text><text x="439" y="59">酸素分子 1 個</text><text x="887" y="59">水分子 2 個</text></g>
+  <use href="#hydrogen" x="112" y="134"/><use href="#hydrogen" x="220" y="134"/>
+  <path d="M307 135h28m-14-14v28" stroke="#506270" stroke-width="5"/>
+  <use href="#o" x="420" y="134"/><use href="#o" x="463" y="134"/>
+  <path d="M580 117h80m-21-20 22 20-22 20" fill="none" stroke="#315568" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <use href="#water" x="799" y="122"/><use href="#water" x="973" y="122"/>
+</svg>

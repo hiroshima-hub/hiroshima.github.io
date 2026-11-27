@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="332" viewBox="0 0 1200 332" role="img" aria-labelledby="title desc">
+  <title id="title">分解した重曹と生成した炭酸ナトリウムの関係</title>
+  <desc id="desc">完全分解を仮定した理論値。重曹0.84 gと1.68 gから、固体が0.53 gと1.06 g残る。物質量では重曹0.0100 molと0.0200 molに対し、生成物は0.0050 molと0.0100 molである。</desc>
+  <style>
+    text { font-family: "Yu Gothic", Meiryo, sans-serif; fill: #192f3c; }
+    .head { font-size: 28px; font-weight: bold; }
+    .axis-label { font-size: 22px; }
+    .tick { font-size: 20px; font-family: Arial, sans-serif; }
+    .axis { fill: none; stroke: #344b57; stroke-width: 2.5; }
+    .guide { fill: none; stroke: #7b8d96; stroke-width: 1.6; stroke-dasharray: 5 5; }
+    .point { fill: white; stroke-width: 3.5; }
+  </style>
+  <g transform="translate(12 0)">
+    <text class="head" x="24" y="37">質量で見る</text>
+    <text class="axis-label" x="24" y="77">残った固体（g）</text>
+    <path class="axis" d="M91 93V255H549"/>
+    <path class="guide" d="M91 204.5H298V255 M91 154H505V255"/>
+    <path d="M91 255 536 146.4" fill="none" stroke="#9a4b25" stroke-width="4"/>
+    <g class="point" stroke="#9a4b25"><circle cx="298" cy="204.5" r="5"/><circle cx="505" cy="154" r="5"/></g>
+    <g class="tick" text-anchor="end"><text x="80" y="261">0</text><text x="80" y="211">0.53</text><text x="80" y="161">1.06</text></g>
+    <g class="tick" text-anchor="middle"><text x="298" y="280">0.84</text><text x="505" y="280">1.68</text></g>
+    <text class="axis-label" x="549" y="319" text-anchor="end">分解した重曹（g）</text>
+  </g>
+  <path d="M585 20v290" stroke="#ccd8df" stroke-width="2"/>
+  <g transform="translate(618 0)">
+    <text class="head" x="24" y="37">物質量で見る</text>
+    <text class="axis-label" x="24" y="77">残った固体（mol）</text>
+    <path class="axis" d="M91 93V255H549"/>
+    <path class="guide" d="M91 215H298V255 M91 175H505V255"/>
+    <path d="M91 255 536 169" fill="none" stroke="#1b6375" stroke-width="4"/>
+    <g class="point" stroke="#1b6375"><circle cx="298" cy="215" r="5"/><circle cx="505" cy="175" r="5"/></g>
+    <g class="tick" text-anchor="end"><text x="80" y="261">0</text><text x="80" y="222">0.0050</text><text x="80" y="182">0.0100</text></g>
+    <g class="tick" text-anchor="middle"><text x="298" y="280">0.0100</text><text x="505" y="280">0.0200</text></g>
+    <text class="axis-label" x="549" y="319" text-anchor="end">分解した重曹（mol）</text>
+  </g>
+</svg>
