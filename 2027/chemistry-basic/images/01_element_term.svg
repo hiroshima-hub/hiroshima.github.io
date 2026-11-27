@@ -8,7 +8,7 @@ text {
 }
 .title { font-size: 32px; font-weight: bold; }
 .body  { font-size: 25px; }
-.small { font-size: 20px; }
+.small { font-size: 25px; }
 .card  { fill: #f2f9f5; stroke: #b8d7cb; stroke-width: 2; }
 .blue  { fill: #397fb5; }
 .red   { fill: #dc6972; }

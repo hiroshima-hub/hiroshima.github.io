@@ -30,16 +30,5 @@
 <path d="M1125 446 H1481" stroke="#d2a15e" stroke-opacity="0.28" stroke-width="1.3" stroke-dasharray="4 9"/>
 <path d="M1125 495 H1481" stroke="#d2a15e" stroke-opacity="0.28" stroke-width="1.3" stroke-dasharray="4 9"/>
 <path d="M1125 544 H1481" stroke="#d2a15e" stroke-opacity="0.28" stroke-width="1.3" stroke-dasharray="4 9"/>
-<text x="33" y="754" font-family="'Noto Sans CJK JP','Yu Gothic','Meiryo',sans-serif" font-size="29" font-weight="700" fill="#243f4c" text-anchor="start" >別の観点：物質の状態</text>
-<text x="570" y="754" font-family="'Noto Sans CJK JP','Yu Gothic','Meiryo',sans-serif" font-size="20" font-weight="500" fill="#687c84" text-anchor="start" >※ 温度・圧力で変わる。純物質・混合物とは独立した分類。</text>
-<rect x="30" y="774" width="499" height="103" rx="14" fill="#f6faf9" stroke="#a5bfc2" stroke-width="2" />
-<text x="52" y="816" font-family="'Noto Sans CJK JP','Yu Gothic','Meiryo',sans-serif" font-size="31" font-weight="700" fill="#214753" text-anchor="start" >固 体</text>
-<path d="M55 856 H502" stroke="#b7c8ca" stroke-width="1.4" stroke-dasharray="5 7"/>
-<rect x="549" y="774" width="499" height="103" rx="14" fill="#f6faf9" stroke="#a5bfc2" stroke-width="2" />
-<text x="571" y="816" font-family="'Noto Sans CJK JP','Yu Gothic','Meiryo',sans-serif" font-size="31" font-weight="700" fill="#214753" text-anchor="start" >液 体</text>
-<path d="M574 856 H1021" stroke="#b7c8ca" stroke-width="1.4" stroke-dasharray="5 7"/>
-<rect x="1068" y="774" width="499" height="103" rx="14" fill="#f6faf9" stroke="#a5bfc2" stroke-width="2" />
-<text x="1090" y="816" font-family="'Noto Sans CJK JP','Yu Gothic','Meiryo',sans-serif" font-size="31" font-weight="700" fill="#214753" text-anchor="start" >気 体</text>
-<path d="M1093 856 H1540" stroke="#b7c8ca" stroke-width="1.4" stroke-dasharray="5 7"/>
-<text x="800" y="896" font-family="'Noto Sans CJK JP','Yu Gothic','Meiryo',sans-serif" font-size="18" font-weight="400" fill="#60747e" text-anchor="middle" >同素体：同じ元素からなる性質の異なる単体同士の関係。該当するものがあれば線で結ぼう。</text>
+<text x="800" y="748" font-family="'Noto Sans CJK JP','Yu Gothic','Meiryo',sans-serif" font-size="28" font-weight="500" fill="#60747e" text-anchor="middle" >同素体：同じ元素からなる性質の異なる単体同士の関係。該当するものがあれば線で結ぼう。</text>
 </svg>
